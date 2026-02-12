@@ -1,0 +1,51 @@
+# Local settings and configuration
+*.local.json
+.claude/settings.local.json
+sales/.claude/settings.local.json
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# API keys and secrets
+**/secrets.json
+**/api-keys.json
+credentials.json
+
+# Node modules (if any build process added)
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Cache
+.cache/
+*.cache
+
+# OS files
+Thumbs.db
+Desktop.ini

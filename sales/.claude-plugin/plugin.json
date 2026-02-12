@@ -1,7 +1,7 @@
 {
-  "name": "sales",
-  "version": "1.0.0",
-  "description": "Prospect, craft outreach, and build deal strategy faster. Prep for calls, manage your pipeline, and write personalized messaging that moves deals forward.",
+  "name": "sales-10x-ai-agent",
+  "version": "2.0.0",
+  "description": "The ultimate 10x AI Sales Agent: lead intelligence, multi-channel outreach, conversational AI, CRM sync, predictive scoring, real-time analytics, automated follow-ups, and comprehensive sales dashboard. Transform your sales process with AI-powered automation.",
   "author": {
     "name": "Anthropic"
   }
