@@ -8,9 +8,17 @@
       "type": "http",
       "url": "https://mcp.hubspot.com/anthropic"
     },
+    "salesforce": {
+      "type": "http",
+      "url": "https://mcp.salesforce.com/mcp"
+    },
     "close": {
       "type": "http",
       "url": "https://mcp.close.com/mcp"
+    },
+    "pipedrive": {
+      "type": "http",
+      "url": "https://mcp.pipedrive.com/mcp"
     },
     "clay": {
       "type": "http",
@@ -19,6 +27,18 @@
     "zoominfo": {
       "type": "http",
       "url": "https://mcp.zoominfo.com/mcp"
+    },
+    "apollo": {
+      "type": "http",
+      "url": "https://api.apollo.io/mcp"
+    },
+    "clearbit": {
+      "type": "http",
+      "url": "https://mcp.clearbit.com/mcp"
+    },
+    "linkedin": {
+      "type": "http",
+      "url": "https://mcp.linkedin.com/sales-navigator/mcp"
     },
     "notion": {
       "type": "http",
@@ -32,9 +52,53 @@
       "type": "http",
       "url": "https://api.fireflies.ai/mcp"
     },
+    "gong": {
+      "type": "http",
+      "url": "https://api.gong.io/mcp"
+    },
+    "chorus": {
+      "type": "http",
+      "url": "https://mcp.chorus.ai/mcp"
+    },
+    "outreach": {
+      "type": "http",
+      "url": "https://api.outreach.io/mcp"
+    },
+    "salesloft": {
+      "type": "http",
+      "url": "https://api.salesloft.com/mcp"
+    },
     "ms365": {
       "type": "http",
       "url": "https://microsoft365.mcp.claude.com/mcp"
+    },
+    "gmail": {
+      "type": "http",
+      "url": "https://mcp.google.com/gmail/mcp"
+    },
+    "calendly": {
+      "type": "http",
+      "url": "https://mcp.calendly.com/mcp"
+    },
+    "zoom": {
+      "type": "http",
+      "url": "https://mcp.zoom.us/mcp"
+    },
+    "intercom": {
+      "type": "http",
+      "url": "https://mcp.intercom.com/mcp"
+    },
+    "stripe": {
+      "type": "http",
+      "url": "https://mcp.stripe.com/mcp"
+    },
+    "docusign": {
+      "type": "http",
+      "url": "https://mcp.docusign.com/mcp"
+    },
+    "typeform": {
+      "type": "http",
+      "url": "https://api.typeform.com/mcp"
     }
   }
 }
